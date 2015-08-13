@@ -67,3 +67,21 @@ Format:
 ##Boilerplate
 
 Switching to https://github.com/szwacz/electron-boilerplate
+
+Open a fresh boilerplate, change the version to the one you wish to use, and run the default app. In the console run: `JSON.stringify(process.versions)`. For the current one I get (after passing through `jq .` for cleanup):
+
+```json
+{
+  "chrome": "43.0.2357.65",
+  "atom-shell": "0.30.4",
+  "electron": "0.30.4",
+  "http_parser": "2.5.0",
+  "node": "2.3.1",
+  "v8": "4.3.61.21",
+  "uv": "1.6.1",
+  "zlib": "1.2.8",
+  "ares": "1.10.1-DEV",
+  "modules": "44",
+  "openssl": "1.0.2c"
+}
+```
