@@ -47,3 +47,8 @@ Format:
     "v8": "3.11"
   },
 ```
+
+
+##Boilerplate
+
+Switching to https://github.com/szwacz/electron-boilerplate
