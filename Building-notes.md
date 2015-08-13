@@ -113,3 +113,12 @@ Missing build/node_modules/serialport/build/serialport/v1.7.4/Release/node-v44-d
 ```
 
 Found: `app/node_modules/serialport/build/serialport/v1.7.4/Release/v8-4.3-darwin-x64/serialport.node` -- not the same. Why?
+
+*Bundled in crosswalk file!*
+
+Brute force:
+
+```bash
+mv app/node_modules/serialport/node_modules/node-pre-gyp/lib/util/abi_crosswalk{,-old}.json
+cp abi_crosswalk.json app/node_modules/serialport/node_modules/node-pre-gyp/lib/util/
+```
