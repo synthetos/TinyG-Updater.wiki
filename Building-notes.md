@@ -1,5 +1,12 @@
 **Problem:** node-pre-gyp doesn't support electron
 
+Error:
+
+```bash
+Error: Unsupported target version: 0.30.1
+```
+
+
 Notes while solving this:
 Electron has a list of version -> ABI at http://gh-contractor-zcbenz.s3.amazonaws.com/atom-shell/dist/index.json
 
