@@ -86,11 +86,12 @@ Open a fresh boilerplate, change the version to the one you wish to use, and run
 }
 ```
 
-Run through the command `jq '{(.["atom-shell"]):{v8}}` Yields:
+Put that in a file called electron-index.json, then run it through the command `cat electron-index.json | jq '.[]|{(.["atom-shell"]):{v8,"node_abi":.modules}}'` Yields:
 
 ```json
 {
   "0.30.4": {
+    "node_abi": "44",
     "v8": "4.3.61.21"
   }
 }
@@ -100,6 +101,7 @@ Put that in a file called `abi_crosswalk.json` and set the environment variable 
 
 ```bash
 export NODE_PRE_GYP_ABI_CROSSWALK=`pwd`/abi_crosswalk.json
+npm run app-install
 ```
 
 Now try to rebuild. (TBD)
