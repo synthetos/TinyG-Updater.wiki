@@ -96,10 +96,10 @@ Run through the command `jq '{(.["atom-shell"]):{v8}}` Yields:
 }
 ```
 
-Put that in a file called `abi_crosswalk.js` and set the environment variable `NODE_PRE_GYP_ABI_CROSSWALK` to point to it, like this:
+Put that in a file called `abi_crosswalk.json` and set the environment variable `NODE_PRE_GYP_ABI_CROSSWALK` to point to it, like this:
 
 ```bash
-export NODE_PRE_GYP_ABI_CROSSWALK=`pwd`/abi_crosswalk.js
+export NODE_PRE_GYP_ABI_CROSSWALK=`pwd`/abi_crosswalk.json
 ```
 
 Now try to rebuild. (TBD)
