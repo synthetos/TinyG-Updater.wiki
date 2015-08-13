@@ -37,6 +37,21 @@ Format:
   },
 ```
 
+Appears to be out-of-date, but is generated from data gathered with this script: https://github.com/atom/electron/blob/master/tools/dump-version-info.js
+
+Relevant code:
+
+```javascript
+  json.version = process.versions['atom-shell'];
+  json.date = getDate();
+
+  var names = ['node', 'v8', 'uv', 'zlib', 'openssl', 'modules', 'chrome']
+  for (var i in names) {
+    var name = names[i];
+    json[name] = process.versions[name];
+  }
+```
+
 node-pre-gyp needs a file called [abi_crosswalk.json](https://github.com/mapbox/node-pre-gyp/blob/096859190f349c996107462d7eb67de08286b58c/lib/util/abi_crosswalk.json) that's called from [versioning.js](https://github.com/mapbox/node-pre-gyp/blob/096859190f349c996107462d7eb67de08286b58c/lib/util/versioning.js)
 
 Format:
