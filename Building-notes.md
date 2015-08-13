@@ -105,3 +105,11 @@ npm run app-install
 ```
 
 Now try to rebuild. (TBD)
+
+FAIL
+
+```
+Missing build/node_modules/serialport/build/serialport/v1.7.4/Release/node-v44-darwin-x64/serialport.node
+```
+
+Found: `app/node_modules/serialport/build/serialport/v1.7.4/Release/v8-4.3-darwin-x64/serialport.node` -- not the same. Why?
