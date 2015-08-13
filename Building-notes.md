@@ -85,3 +85,21 @@ Open a fresh boilerplate, change the version to the one you wish to use, and run
   "openssl": "1.0.2c"
 }
 ```
+
+Run through the command `jq '{(.["atom-shell"]):{v8}}` Yields:
+
+```json
+{
+  "0.30.4": {
+    "v8": "4.3.61.21"
+  }
+}
+```
+
+Put that in a file called `abi_crosswalk.js` and set the environment variable `NODE_PRE_GYP_ABI_CROSSWALK` to point to it, like this:
+
+```bash
+export NODE_PRE_GYP_ABI_CROSSWALK=`pwd`/abi_crosswalk.js
+```
+
+Now try to rebuild. (TBD)
